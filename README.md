@@ -1,4 +1,4 @@
-# rss-feed
+# recomender
 
 English / [日本語](README.ja.md)
 
